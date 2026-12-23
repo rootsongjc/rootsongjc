@@ -1,7 +1,7 @@
 ## Hi, I’m Jimmy Song
 
 AI-Native Infrastructure · Agentic Runtime · Developer Advocate · CNCF Ambassador  
-Open-Source Ecosystem VP @ [Dynamia.ai](https://dynamia.ai)
+Founding Chapter Lead, AAIF Beijing
 
 I work on **how AI systems run in production**.
 
@@ -9,12 +9,11 @@ My focus is not models, but the **infrastructure, runtime, and engineering disci
 
 ### What I Work On
 
+- **Agent Infrastructure**  
+  Tool use, approval boundaries, and task observability. I run real tasks in [Agentic Infra Lab](https://github.com/rootsongjc/agentic-infra-lab) to see what evidence each step leaves and how to evaluate outcomes and costs.
+
 - **AI-Native Infrastructure**  
   Runtime abstractions, resource scheduling, isolation, cost and lifecycle management for AI workloads.
-
-- **GPU Scheduling & Virtualization (HAMi)**  
-  Building **HAMi** — GPU sharing/virtualization and scheduling for Kubernetes to improve utilization, governance, and multi-tenant efficiency.  
-  **Project:** https://github.com/Project-HAMi/HAMi
 
 - **Agentic & RAG Systems**  
   Retrieval-augmented architectures, stateful agents, evaluation and observability of long-running AI systems.
@@ -24,6 +23,15 @@ My focus is not models, but the **infrastructure, runtime, and engineering disci
 
 - **Open Source & Ecosystems**  
   Developer platforms, community-driven infrastructure, and sustainable open-source governance.
+
+### Earlier Focus
+
+Before my current focus, my work moved through these projects:
+
+- **Big data**: Hadoop, Spark
+- **Containers and orchestration**: Docker, Kubernetes
+- **Service mesh**: Istio, Envoy
+- **GPU sharing and scheduling**: [HAMi](https://github.com/Project-HAMi/HAMi). My work on HAMi helped developers with GPU sharing and isolation in Kubernetes.
 
 ### Background
 
